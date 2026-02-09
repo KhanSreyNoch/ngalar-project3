@@ -1,0 +1,117 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins" sans-serif;
+}
+@media (max-width: 700px) {
+  .cummunity_right > h1 {
+    font-size: 15px;
+  }
+  .cummunity_right > h1 {
+    font-size: 15px;
+  }
+  .container_cummunity_footer {
+    font-size: 10px;
+  }
+  .cummunity_footer_icon {
+    font-size: 20px;
+    display: flex;
+    flex-wrap: wrap;
+  }
+  .cummunity_footer_icon1 {
+    font-size: 20px;
+    display: flex;
+    flex-wrap: wrap;
+  }
+  .cummunity_home {
+    display: flex;
+    flex-wrap: wrap;
+  }
+  .container {
+    display: flex;
+    flex-wrap: wrap;
+  }
+  .community {
+    display: flex;
+    flex-wrap: wrap;
+  }
+}
+.community {
+  margin-top: 55px;
+  display: flex;
+  justify-content: center;
+}
+.cummunity_home {
+  width: 80%;
+
+  display: flex;
+  justify-content: space-between;
+}
+.cummunity_left > img {
+  height: 350px;
+  width: 340px;
+  border-color: antiquewhite;
+}
+.cummunity_right {
+  margin: 40px 50px;
+  font-size: 15px;
+  width: 55%;
+}
+.cummunity_right > h1 {
+  margin-bottom: 20px;
+}
+.cummunity_right > p {
+  color: #949494;
+}
+.btn_register {
+  color: white;
+  font-size: 16px;
+  background-color: rgb(37, 184, 37);
+  justify-content: center;
+  display: flex;
+  align-items: center;
+  margin-top: 20px;
+  height: 50px;
+  width: 170px;
+  border-radius: 7px;
+}
+
+.cummunity_footer {
+  background-color: #f5f7fa;
+  margin-top: 70px;
+  display: flex;
+  justify-content: center;
+}
+.container {
+  width: 80%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.container_cummunity_footer > h2 {
+  color: rgb(43, 189, 43);
+  font-size: 30px;
+}
+.cummunity_footer_icon {
+  margin: 50px 80px;
+}
+.blog-icon {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 25px;
+}
+.blog-icon > i {
+  font-size: 30px;
+  color: rgb(89, 196, 89);
+}
+.blog-icon > .num-text > h4 {
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+.cummunity_footer_icon1 {
+  display: flex;
+  gap: 70px;
+  margin: 30px 10px;
+}
